@@ -41,9 +41,11 @@ practical, and include a direct source link and identify whether it came from
 the GitHub Blog or GitHub Changelog. Make a focused update to
 `site/content/github-info.md`; do not change any other file.
 
-Use the edit tool only for the page update. Propose the change through the
-configured create-pull-request safe output, requesting Mona as reviewer. Never
-write directly to the default branch or use another write mechanism. If either
-source cannot be fetched or the available evidence is insufficient, make no
-speculative changes and report the task incomplete. If there is no useful new
-information or the page already covers it, call `noop` with a brief reason.
+Use the edit tool only for the page update. After making a useful change, open
+one pull request for Mona to review using the configured
+`create-pull-request` safe output; Mona (`mona`) is configured as the reviewer.
+Do not just describe the proposed change. Never write directly to the default
+branch or use another write mechanism. If either source cannot be fetched or
+the available evidence is insufficient, make no speculative changes and
+report the task incomplete. If there is no useful new information or the page
+already covers it, call `noop` with a brief reason.
