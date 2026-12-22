@@ -19,8 +19,9 @@ network:
     - github.blog
     - awesome-copilot.github.com
 engine:
-   id: copilot
-   copilot-sdk: true
+  id: copilot
+  copilot-sdk: true
+  model: claude-haiku-5.5
 ---
 
 # Update Mona's GitHub Info website
