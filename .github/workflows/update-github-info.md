@@ -11,6 +11,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
+model: claude-haiku-5.5
 model-routing: false
 tools:
   edit: true
